@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Privacy · Relayfox</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <a class="brand" href="index.html">Relayfox</a>
+    <nav><a href="setup.html">Setup</a><a href="support.html">Support</a></nav>
+  </header>
+  <main>
+    <article>
+      <div class="eyebrow">KaanCanINC · Data handling</div>
+      <h1>Privacy</h1>
+      <p>
+        Relayfox provides local browser access to a connected MCP client.
+        Relayfox operates without a hosted backend, telemetry or an analytics
+        account. Review the client’s data policies before sharing a page.
+      </p>
+      <h2>What can be accessed</h2>
+      <p>
+        Shared pages may contain personal information. Reading access exposes
+        rendered page text, URLs and links. Interaction access additionally
+        permits actions such as clicking and filling fields. Screenshots require
+        a separate grant.
+      </p>
+      <h2>How data travels</h2>
+      <p>
+        The browser communicates with the local bridge. The connected AI client
+        may send tool results to its model provider. Avoid sharing sensitive
+        pages unless you intend that information to reach that provider.
+      </p>
+      <h2>Access and control</h2>
+      <p>
+        A persistent per-profile pairing credential is stored in Firefox
+        extension storage.local and on the computer in ~/.relayfox. Protect your
+        local account and profile files. Sharing is granted per tab and ends on
+        expiry or navigation. Stop sharing in the extension at any time. Use
+        Forget pairing in the extension to stop sharing and remove the browser’s
+        saved credential. When the bridge is online, the extension requests
+        revocation of the local credential. The popup reports whether the
+        desktop record was revoked. If offline or disconnected, local bridge
+        records may remain in ~/.relayfox. Review the local records before
+        removing them manually. A pairing token is temporary and single-use. It
+        may appear in your assistant transcript, so keep that conversation
+        private and never include the token in screenshots or reports.
+      </p>
+      <h2>Questions</h2>
+      <p>
+        See <a href="support.html">support</a> for reporting issues. Do not
+        include pairing tokens, credentials or private page content in public
+        reports.
+      </p>
+    </article>
+  </main>
+  <footer>
+    Independent third-party integration · <a href="index.html">Home</a>
+  </footer>
+</html>

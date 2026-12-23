@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Setup · Relayfox</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <a class="brand" href="index.html">Relayfox</a>
+    <nav>
+      <a href="support.html">Support</a><a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+      <div class="eyebrow">Getting started</div>
+      <h1>Set up Relayfox</h1>
+      <p>
+        Requirements include Firefox, Codex CLI with plugin support, and Node.js
+        22 or later. The preview has been tested on Linux. Other platforms may
+        require additional verification. Use a supported release from the
+        repository.
+      </p>
+      <h2>1. Install the extension</h2>
+      <p>
+        Open the
+        <a href="https://github.com/KaanCanINC/relayfox/releases"
+          >preview releases</a
+        >
+        once available. For preview builds, follow the release instructions in
+        the <a href="https://github.com/KaanCanINC/relayfox">repository</a>.
+        Temporary add-ons must be reloaded after Firefox restarts.
+      </p>
+      <h2>2. Install the Codex plugin</h2>
+      <p>Add the repository marketplace, then install the plugin.</p>
+      <pre
+        id="commands"
+      ><code>codex plugin marketplace add https://github.com/KaanCanINC/relayfox
+codex plugin add relayfox@relayfox-preview</code></pre>
+      <button id="copy">Copy commands</button
+      ><span id="copy-status" role="status"></span>
+      <script src="setup.js" defer></script>
+      <p>
+        For a local checkout, use its absolute directory in the first command.
+        If installation fails, check that Codex CLI and Node.js are on your
+        PATH. Start a new Codex session after installation.
+      </p>
+      <h2>3. Pair this browser profile</h2>
+      <ol>
+        <li>
+          Ask Codex to run Relayfox’s <code>pairing_code</code> tool in the
+          intended session. If several sessions are running, ask for
+          session_info and match the displayed label when sharing.
+        </li>
+        <li>
+          Open Relayfox in Firefox and enter the single-use pairing token.
+        </li>
+        <li>On a web tab, choose reading or interaction access.</li>
+      </ol>
+      <p>
+        Pairing persists for this machine and browser profile. Open the toolbar
+        popup to reconnect after restarts. The token is single-use. Never share
+        it or include it in screenshots. Page access expires after 15 minutes or
+        navigation. Re-share the page when needed.
+      </p>
+      <h2>4. Try a read</h2>
+      <p>
+        Ask Codex to list shared tabs and summarize the selected page. Review
+        the site and access level before allowing interaction.
+      </p>
+    </article>
+  </main>
+  <footer>
+    Independent third-party integration · <a href="index.html">Home</a>
+  </footer>
+</html>
