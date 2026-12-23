@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+dist/
+*.log
+.env*
+.relayfox/
+__pycache__/
+*.pem
+*.key

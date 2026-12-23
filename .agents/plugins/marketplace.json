@@ -1,0 +1,10 @@
+{
+  "name": "relayfox-preview",
+  "interface": {"displayName": "Relayfox Preview"},
+  "plugins": [{
+    "name": "relayfox",
+    "source": {"source": "local", "path": "./plugins/relayfox"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

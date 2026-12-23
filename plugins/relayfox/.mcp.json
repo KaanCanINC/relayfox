@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "relayfox_preview": {
+      "command": "node",
+      "args": ["server.cjs"],
+      "cwd": "."
+    }
+  }
+}

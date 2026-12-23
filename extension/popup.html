@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Relayfox</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icon.svg" width="32" height="32" alt="" /><strong
+          >Relayfox</strong
+        ><span>Firefox bridge</span>
+      </header>
+      <p id="status" role="status" aria-live="polite">Checking connection…</p>
+      <section id="connection" hidden>
+        <p id="help"></p>
+        <button id="setup">Open setup guide</button>
+        <form id="pairForm">
+          <label for="code">Single-use token · remember this browser</label
+          ><input
+            id="code"
+            type="password"
+            autocomplete="one-time-code"
+            maxlength="64"
+            required
+          /><button type="submit">Pair browser</button>
+        </form>
+        <a
+          href="https://github.com/KaanCanINC/relayfox#installation"
+          target="_blank"
+          rel="noopener noreferrer"
+          >View plugin on GitHub ↗</a
+        >
+      </section>
+      <section id="sharing" hidden>
+        <label id="sessionLabel" hidden
+          >Codex session (switching stops sharing)
+          <select id="session"></select
+        ></label>
+        <p id="sessionInfo"></p>
+        <h1 id="site">Current tab</h1>
+        <p id="access" role="status"></p>
+        <p>
+          Shared text, links and URLs go to Codex and may reach its AI provider.
+        </p>
+        <label
+          ><input id="pixels" type="checkbox" /> Allow screenshots on next
+          share</label
+        >
+        <button id="read" class="primary">Share for reading</button>
+        <button id="write">Share with interaction</button>
+        <p>
+          Interaction permits clicking, editing and submitting forms. Access
+          ends after 15 minutes or on navigation.
+        </p>
+        <button id="stop">Stop sharing this tab</button>
+      </section>
+      <footer>
+        <button id="retry">Refresh connection</button
+        ><button id="disconnect" hidden>Forget pairing</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

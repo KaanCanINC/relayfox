@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Set up Relayfox</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body class="guide">
+    <main>
+      <header>
+        <img src="icon.svg" width="36" height="36" alt="" /><strong
+          >Relayfox</strong
+        ><span>Setup guide</span>
+      </header>
+      <h1>Connect Firefox to Codex</h1>
+      <p>
+        Relayfox is an independent Firefox integration. Install the desktop
+        plugin, pair your browser, then share individual tabs when needed.
+      </p>
+      <h2>1. Install the plugin</h2>
+      <p>
+        These commands require Codex CLI and Node.js 22 or newer. Run them in
+        your terminal.
+      </p>
+      <pre id="commands" tabindex="0"></pre>
+      <button id="copy">Copy commands</button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <details>
+        <summary>Using an unpublished local copy?</summary>
+        <p>
+          Enter the absolute path to the marketplace folder containing
+          <code>.agents/plugins/marketplace.json</code>. These commands use
+          POSIX shell quoting.
+        </p>
+        <label for="path">Marketplace folder</label
+        ><input id="path" placeholder="/path/to/relayfox" autocomplete="off" />
+      </details>
+      <h2>2. Start a Codex session</h2>
+      <p>
+        Open a new session with the Relayfox plugin enabled. Ask Codex to run
+        Relayfox’s <code>pairing_code</code> tool and give you its temporary
+        token. The token expires after two minutes and may remain in the chat
+        transcript. Never post it.
+      </p>
+      <h2>3. Pair this browser</h2>
+      <p>
+        Open the Relayfox toolbar button, paste the token and choose
+        <strong>Pair browser</strong>. Successful pairing is remembered. Use
+        <strong>Forget pairing</strong> to revoke it and stop all sharing.
+      </p>
+      <h2>4. Share a tab</h2>
+      <p>
+        Open a web page and choose reading or interaction in the toolbar. Access
+        expires after 15 minutes or when you navigate. If multiple Codex
+        sessions are connected, ask Codex for <code>session_info</code> and
+        select the matching session. Switching ends existing tab grants.
+      </p>
+      <p>
+        Only share pages you trust. Page content may be processed by your AI
+        provider.
+      </p>
+      <p>
+        <a
+          href="https://github.com/KaanCanINC/relayfox/blob/main/PRIVACY.md"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Privacy and storage</a
+        >
+        ·
+        <a
+          href="https://github.com/KaanCanINC/relayfox/issues"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Support</a
+        >
+      </p>
+    </main>
+    <script src="setup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "relayfox",
+  "version": "2.1.0",
+  "description": "Independent Firefox browser bridge for user-authorized page access.",
+  "requires_local_executor": true,
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Relayfox",
+    "shortDescription": "Work with explicitly shared Firefox tabs.",
+    "longDescription": "Connect a local Firefox extension to Codex through MCP. Share individual tabs with separate read and interaction permissions.",
+    "developerName": "Relayfox",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": ["List my shared Firefox tabs."]
+  }
+}
